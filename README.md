@@ -1,4 +1,1 @@
 
-<Solution>
-  <Project Path="WpfApp210вариантАрт/WpfApp210вариантАрт.csproj" Id="eb14f777-b73e-43b6-9e87-19750e7c4ca1" />
-</Solution>
